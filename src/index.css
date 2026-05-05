@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-dm bg-chai-50 text-chai-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-chai-400 hover:bg-chai-600 text-white font-medium px-8 py-3 rounded-full transition-all duration-200 hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply bg-transparent border-2 border-chai-200 hover:border-chai-400 text-chai-700 font-medium px-8 py-3 rounded-full transition-all duration-200;
+  }
+  .section-tag {
+    @apply text-xs tracking-widest uppercase text-chai-400 font-medium mb-2;
+  }
+  .section-title {
+    @apply font-playfair text-4xl md:text-5xl font-bold text-smoke leading-tight mb-4;
+  }
+  .section-sub {
+    @apply text-chai-600 font-light leading-relaxed text-base;
+  }
+}
